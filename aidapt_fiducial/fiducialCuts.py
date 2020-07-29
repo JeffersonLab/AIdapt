@@ -17,8 +17,8 @@ class FiducialCuts:
 
     # Private methods
 
-    def _passes_phi(self, phi):
-        return math.degrees(phi) < abs(self.phi_cut)
+    def _passes_phi(self, phi, sector):
+        return abs(math.degrees(abs(phi) - (sector * 60))) < self.phi_cut
 
     def _passes_theta(self, theta):
         return math.cos(theta) < self.costheta_cut
