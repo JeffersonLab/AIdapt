@@ -11,7 +11,8 @@ class Event:
         self.sectors = {
             0: (0, 30),
             1: (30, 90),
-            2: (90, 150)
+            2: (90, 150),
+            3: (150, 180)
         }        
 
     def get_proton_phi(self):
